@@ -25,7 +25,7 @@
 
 - install-utilery.sh
   - queries.yml
-  - new-querie.yml
+  - new-query.yml
   - tiles-diff.sh
     - purge-diff.py
     - clean-diff.py
