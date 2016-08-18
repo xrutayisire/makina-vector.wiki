@@ -55,4 +55,4 @@ When you finish the installation you can lauch the Django server:
 
 You can now open you browser and open « `%%%:%%%` » and change %%% with the host and the port you used for the Django server.
 
-![alt tag](http://image.noelshack.com/fichiers/2016/33/1471529065-screenshot-from-2016-08-18-16-02-53.png)
+![alt tag](http://image.noelshack.com/fichiers/2016/33/1471529147-screenshot-from-2016-08-18-16-05-24.png)
