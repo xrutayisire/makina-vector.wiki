@@ -24,11 +24,12 @@ MakinaVector can be divide in different part:
 <a name="problem" />
 ## What Problem Does MakinaVector Solve?
 
-MakinaVector is automatically updated every 5 minutes with a cron job so you don't have to care about the change in OpenStreetMap data.
+The database is automatically updated every 5 minutes with a cron job so you don't have to care about the change in OpenStreetMap data.
 Because of the pbf tiles, the map MakinaVector create is easy to style and with the possibility to add your own layer you can create a customize map fast and lightweight.
-Because from your browser you can choose the render you want for the map, MakinaVector make it very easy to display or hide a layer so you can allways have the perfect map for what you want.
+Because from your browser you can choose the render you want for the map, it is very easy to display or hide a layer so you can always have the perfect map for what you want.
+All the tiles are saved in cache to serve faster with the time.
 
 <a name="how" />
 ## How Does MakinaVector Accomplish Its Goals?
 
-MakinaVector allows you to easily create a PostGIS database and import OpenStreetMap data in it. To do so, MakinaVector use imposm3, an importer for OpenStreetMap data. To create the pbf (Protocol Buffers) tiles we make a choice to use Utilery. Utilery is a vector tile manufacturing from PostGIS, it give you a maximum of possibility in a simple python program. To serve the tiles in a browser we use Django, this allow us make a website with MapBox and to do a composite map.
+MakinaVector allows you to easily create a PostGIS database and import OpenStreetMap data in it. To do so, MakinaVector use imposm3, an importer for OpenStreetMap data. To create the pbf (Protocol Buffers) tiles we make a choice to use Utilery. Utilery is a vector tile manufacturing from PostGIS, it give you a maximum of possibility in a simple python program. To serve the tiles in a browser we use Django, this allow us make a website with MapBox and to do a composite map. To save the tiles in cache we use varnish, a fast HTTP cache.
