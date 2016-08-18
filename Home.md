@@ -13,7 +13,7 @@ Since 2004 OpenStreetMap give free access to a map of the world. MakinaVector us
 <a name="purpose" />
 ## What Is MakinaVector For?
 
-The final purpose of MakinaVector is to deliver tiles in real times from a small city to the world and to give you the possibility to add your own layer. 
+The final purpose of MakinaVector is to deliver tiles in real times from a small city to the world and to give you the possibility to add your own layer.  
 MakinaVector can be divide in different part:
 - The database part with the OpenStreetMap data.
 - The generation of tiles with a vector tile manufacturing.
