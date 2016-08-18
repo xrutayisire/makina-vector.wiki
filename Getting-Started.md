@@ -34,7 +34,7 @@ You can now start the varnish cache: run « `sudo service varnish start` »
 Because the OpenStreetMap data is allways up to date you need also to remove the ouptated tiles from cache. To do so edit « purge-tiles-diff.sh » and change the « setup user » at the top of the file.  
 After that run « `sudo sh purge-tiles-diff.sh` » from the repository folder.
 
-[Optional]
+[Optional]  
 If you want to manualy cache a delimited zone you need to edit cache-tiles.py » and change the « setup user » at the top of the file and run « `sudo sh cache-tiles.py` » from the repository folder.
 
 <a name="django" />
