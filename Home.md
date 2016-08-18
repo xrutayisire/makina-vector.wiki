@@ -1,4 +1,4 @@
-# MakinaVector
+## Contents
 
 1. <a href="#what">What Is MakinaVector?</a>
 1. <a href="#purpose">What Is MakinaVector For?</a>
