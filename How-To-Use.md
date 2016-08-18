@@ -8,26 +8,26 @@
 <a name='multiple'/>
 ## Multiple layers
 
-Because MakinaVector allow you to add or remove layer directly from you browser, you have an option to disable it from the backend.
-To temporarily remove this option you just have to edit the « multiple-style.json » file in the templates folder in your Django map application and change the first line:
+Because MakinaVector allows you to add or remove layer directly from you browser, you have the option to disable it from the backend.
+To temporarily remove this option you just have to edit the « multiple-style.json » file in the templates folder in your Django map application and change the first line:
 - `"multiple_style": true,` with this `"multiple_style": false,`
 
 <a name='add'/>
 ## Add a layer
 
 If you enable the multiple layer option you can from your browser add a layer.
-You will need a .geojson or a .json file with geojson geometry in it.
-You just have to press the « Add layer » button, give a name to your layer and upload your geometry.
+You will need a .geojson or a .json file with geoJSON geometry in it.
+You just have to press the « Add layer » button, give a name to your layer and upload your geometry.
 This will add the geometry into your database, after that you will have your own geometry directly in the map with a basic style and querie.
-If you want more customization you can change the style in the « multiple-style.json » file in the templates folder in your Django map application and the querie in the « queries.yml » file in your utilery folder.
+If you want more customization you can change the style in the « multiple-style.json » file in the templates folder in your Django map application and the query in the « queries.yml » file in your utilery folder.
 
 <a name='remove'/>
 ## Remove a layer
 
-To safely remove a layer you just have to use the button « Remove layer ».
-Of course you not allow to remove layer you didn't add yourself.
+To safely remove a layer you just have to use the button « Remove layer ».
+Of course, you are not allowed to remove layer you didn't add yourself.
 
 <a name='display'/>
 ## Display/Hide a layer
 
-From your browser you can display or hide all the layer you want. This feature is all made in front-end with MapBox and you just have to check or uncheck the checkbox.
+From your browser, you can display or hide all the layer you want. This feature is all made in front-end with MapBox and you just have to check or uncheck the checkbox.
