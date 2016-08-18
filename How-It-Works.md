@@ -12,10 +12,11 @@
   - import-initial.sh
     - mapping.yml
   - import-external.sh
+  - sql.sh
     - function.sql
-    - generate-trigger-D.sql
-    - generate-trigger-I-U.sql
     - table.sql
+    - generate-trigger-I-U.sql
+    - generate-trigger-D.sql
   - import-diff.sh
     - majdb.sh
 
