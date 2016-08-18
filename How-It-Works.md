@@ -8,12 +8,52 @@
 <a name="database" />
 ## Database
 
+- install-database.sh
+  - import-initial.sh
+    - mapping.yml
+  - import-external.sh
+    - function.sql
+    - generate-trigger-D.sql
+    - generate-trigger-I-U.sql
+    - table.sql
+  - import-diff.sh
+    - majdb.sh
+
 <a name="utilery" />
 ## Utilery
+
+- install-utilery.sh
+  - queries.yml
+  - new-querie.yml
+  - tiles-diff.sh
+    - purge-diff.py
+    - clean-diff.py
 
 <a name="varnish" />
 ## Varnish
 
+- install-varnish.sh
+- purge-tiles-diff.sh
+- cache-tiles.py
+
 <a name="django" />
 ## Django
 
+- install-django.sh
+  - setttings.py
+  - composite/urls.py
+  - views.py
+  - map/urls.py 
+  - javascript
+    - map.js
+    - menu.js
+    - style.js
+    - modal-ajax.js
+    - input-custom.js
+  - css
+    - map.css
+  - index.html
+  - style
+    - style.json
+    - multiple-style.json
+    - new-style.json
