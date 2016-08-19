@@ -38,11 +38,12 @@ If you want to manually cache a delimited zone you need to edit « cache-tiles.p
 <a name="django" />
 ## Django
 
-To display the tiles in a map you need to install Django.  
+To display the tiles in a map you need to install Django.
 - Edit « install-django.sh » and change the « setup user » at the top of the file.
+- Edit « views.py » in django/map and change all the variables with your actual setup.
 - Run « `sudo sh install-django.sh` » from the repository folder.
 - Edit composite/settings.py in your django project folder and add « `'map'` » in « `INSTALLED_APPS = []` »
-- Edit « views.py » in your Django map application and change all the variables with your actual setup.
+
 
 When you finish the installation you can lauch the Django server:
 - Go to the folder of Django where manage.py is.
