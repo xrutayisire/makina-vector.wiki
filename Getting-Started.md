@@ -19,9 +19,7 @@ After that run « `sudo sh install-database.sh` » from the repository folder.
 To generate vector tiles you need utilery so edit « install-utilery.sh » and change the « setup user » at the top of the file.  
 When it's done run « `sudo sh install-utilery.sh` » from the repository folder.
 After completed the installation you will need to start utilery:
-- Add the config for Utilery:
-    - Run « `export UTILERY_SETTINGS=%%%/utilery/utilery/config/default.py` » and change %%% with the right directory.
-- Run « `%%%/utilery-virtualenv/bin/python %%%/utilery/utilery/serve.py` » and change %%% with the right directory.
+- Run « `sudo systemctl start utilery.service` ».
 
 <a name="varnish" />
 ## Varnish
@@ -48,7 +46,7 @@ To display the tiles in a map you need to install Django.
 
 When you finish the installation you can lauch the Django server:
 - Go to the folder of Django where manage.py is.
-- Run « `%%%/utilery-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you use in views.py
+- Run « sudo `%%%/utilery-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you use in views.py
 
 <a name="ready" />
 ## Ready to go !
