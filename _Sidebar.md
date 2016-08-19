@@ -3,3 +3,4 @@
 * [How it Works](https://github.com/xavierrutayisire/MakinaVector/wiki/How-It-Works)
 * [How To Use](https://github.com/xavierrutayisire/MakinaVector/wiki/How-To-Use)
 * [Webography](https://github.com/xavierrutayisire/MakinaVector/wiki/Webography)
+* [FAQ](https://github.com/xavierrutayisire/MakinaVector/wiki/FAQ)
