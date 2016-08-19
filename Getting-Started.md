@@ -42,7 +42,7 @@ To display the tiles in a map you need to install Django.
 - Edit « install-django.sh » and change the « setup user » at the top of the file.
 - Edit « views.py » in django/map and change all the variables with your actual setup.
 - Run « `sudo sh install-django.sh` » from the repository folder.
-- Edit composite/settings.py in your django project folder and add « `'map'` » in « `INSTALLED_APPS = []` »
+- Edit composite/settings.py in your django project folder and add « `'map',` » in « `INSTALLED_APPS = []` »
 
 
 When you finish the installation you can lauch the Django server:
