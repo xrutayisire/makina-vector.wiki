@@ -53,7 +53,7 @@ To display the tiles in a map you need to install Django.
 
 **_// Temporarily (working on it) //_**  
 
-To discard error: 'Cross origin requests are only supported for HTTP.':
+To discard error 'Cross origin requests are only supported for HTTP.':
 - Please install this plugin for google chrome: 
 [here](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)  
 
