@@ -26,15 +26,14 @@
 - install-utilery.sh
   - queries.yml
   - new-query.yml
-  - tiles-diff.sh
-    - purge-diff.py
-    - clean-diff.py
 
 <a name="varnish" />
 ## Varnish
 
 - install-varnish.sh
 - purge-tiles-diff.sh
+  - purge-diff.py
+  - clean-diff.py
 - cache-tiles.py
 
 <a name="django" />
