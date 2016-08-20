@@ -18,7 +18,7 @@
     - generate-trigger-I-U.sql
     - generate-trigger-D.sql
   - import-diff.sh
-    - majdb.sh
+    - update-database.sh
 
 <a name="utilery" />
 ## Utilery
