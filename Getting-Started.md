@@ -51,6 +51,13 @@ To display the tiles in a map you need to install Django.
 - Run « `sudo sh install-django.sh` » from the repository folder.
 - Edit composite/settings.py in your django project folder and add « `'map',` » in « `INSTALLED_APPS = []` »
 
+**_// Temporarily (working on it) //_**  
+
+To discard error: 'Cross origin requests are only supported for HTTP.':
+- Please install this plugin for google chrome: 
+[here](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)  
+
+**_// Temporarily //_**
 
 When you finish the installation you can launch the Django server:
 - Go to the folder of Django where manage.py is.
