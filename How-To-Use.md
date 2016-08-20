@@ -31,4 +31,5 @@ Of course, you are not allowed to remove layer you didn't add yourself.
 <a name='display'/>
 ## Display/Hide a layer
 
-From your browser, you can display or hide all the layer you want. This feature is all made in front-end with MapBox and you just have to check or uncheck the checkbox.
+From your browser, you can display or hide all the layer you want.  
+This feature is all made in front-end with MapBox and you just have to check or uncheck the checkbox.
