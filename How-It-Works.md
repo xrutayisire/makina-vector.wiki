@@ -31,7 +31,6 @@
 ## Varnish
 
 - install-varnish.sh
-- purge-tiles-diff.sh
   - purge-diff.py
   - clean-diff.py
 - cache-tiles.py
