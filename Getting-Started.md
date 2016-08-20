@@ -36,8 +36,8 @@ To check if varnish is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
 
 You can restart or stop varnish:
-- « `sudo service varnish restart` ».
-- « `sudo service varnish stop` ».
+- « `sudo systemctl restart varnish.service` ».
+- « `sudo systemctl stop varnish.service` ».
 
 [Optional]  
 If you want to manually cache a delimited zone you need to edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file and run « `sudo %%%/utilery-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
