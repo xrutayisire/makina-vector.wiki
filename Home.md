@@ -25,11 +25,11 @@ MakinaVector can be divided in different part:
 ## What Problem Does MakinaVector Solve?
 
 The database is automatically updated every 5 minutes with a cron job so you don't have to care about the change in OpenStreetMap data.
-Because of the pbf tiles, the map MakinaVector create is easy to style and with the possibility to add your own layer you can customize your map. The map will be fast and lightweight.
-Because from your browser you can choose the render you want for the map, it is very easy to display or hide a layer so you can always have the perfect map for what you want.
-All the tiles are saved in the cache to serve faster with the time.
+Because of the pbf (Protocol Buffers) tiles, the map MakinaVector create is easy to style and with the possibility to add your own layer you free to customize it. The map will also be fast and lightweight because of this technology.
+From your browser you can choose the render you want for the map so it is very easy to display or hide a layer and so always have the perfect map for what you want.
+All the tiles are saved in the cache to serve faster with time.
 
 <a name="how" />
 ## How Does MakinaVector Accomplish Its Goals?
 
-MakinaVector allows you to easily create a PostGIS database and import OpenStreetMap data in it. To do so, MakinaVector use imposm3, an importer for OpenStreetMap data. To create the pbf (Protocol Buffers) tiles we make a choice to use Utilery. Utilery is a vector tile manufacturing from PostGIS, it gives you a maximum of possibility in a simple python program. To serve the tiles in a browser we use Django, this allows us make a website with MapBox and to do a composite map. To save the tiles in the cache we use varnish, a fast HTTP cache.
+MakinaVector allows you to easily create a PostGIS database and import OpenStreetMap data in it. To do so, MakinaVector use imposm3, an importer for OpenStreetMap data. To create the pbf (Protocol Buffers) tiles, we make a choice to use Utilery. Utilery is a vector tile manufacturing from PostGIS, it gives you a maximum of possibility in a simple python program. To save the tiles in the cache we use varnish, a fast HTTP cache. To serve the tiles in a browser we use Django, this allows us to make a website with MapBox and to do a composite map. 
