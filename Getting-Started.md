@@ -18,8 +18,13 @@ After that run « `sudo sh install-database.sh` » from the repository folder.
 
 To generate vector tiles you need utilery so edit « install-utilery.sh » and change the « setup user » at the top of the file.  
 When it's done run « `sudo sh install-utilery.sh` » from the repository folder.
-After completed the installation you will need to start utilery:
-- Run « `sudo systemctl start utilery.service` ».
+
+To check if utilery is installed and running:
+- Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
+
+You can restart or stop utilery:
+- « `sudo systemctl restart utilery.service` ».
+- « `sudo systemctl stop utilery.service` ».
 
 <a name="varnish" />
 ## Varnish
@@ -27,13 +32,15 @@ After completed the installation you will need to start utilery:
 All the generated tiles will be saved in a varnish cache. To install this feature edit « install-varnish.sh » and change the « setup user » at the top of the file.  
 Next run « `sudo sh install-varnish.sh` » from the repository folder.
 
-You can now start the varnish cache: run « `sudo service varnish start` »
+To check if varnish is installed and running:
+- Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
 
-Because the OpenStreetMap data is always up to date you need also to remove the outdated tiles from the cache. To do so edit « purge-tiles-diff.sh » and change the « setup user » at the top of the file.  
-After that run « `sudo sh purge-tiles-diff.sh` » from the repository folder.
+You can restart or stop varnish:
+- « `sudo service varnish restart` ».
+- « `sudo service varnish stop` ».
 
 [Optional]  
-If you want to manually cache a delimited zone you need to edit « cache-tiles.py » and change the « setup user » at the top of the file and run « `sudo sh cache-tiles.py` » from the repository folder.
+If you want to manually cache a delimited zone you need to edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file and run « `sudo %%%/utilery-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
 
 <a name="django" />
 ## Django
@@ -45,7 +52,7 @@ To display the tiles in a map you need to install Django.
 - Edit composite/settings.py in your django project folder and add « `'map',` » in « `INSTALLED_APPS = []` »
 
 
-When you finish the installation you can lauch the Django server:
+When you finish the installation you can launch the Django server:
 - Go to the folder of Django where manage.py is.
 - Run « sudo `%%%/utilery-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you use in views.py
 
