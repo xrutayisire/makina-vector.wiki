@@ -11,7 +11,7 @@
 
 The first step to deploy this repository is to correctly install the database.  
 To do so edit « install-database.sh » and change the « setup user » at the top of the file.  
-After that run « `sudo sh install-database.sh` » from the repository folder.
+After that, run « `sudo sh install-database.sh` » from the repository folder.
 
 <a name="utilery" />
 ## Utilery
