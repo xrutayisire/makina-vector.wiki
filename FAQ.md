@@ -7,13 +7,13 @@
 1. <a href="#mapbox">Do we need to use MapBox for the front-end?</a>
 
 <a name='imposm3'/>
-## Why you choose Imposm3 over Osm2pgsql?
+## Why did you choose Imposm3 over Osm2pgsql?
 
 <a name='utilery'/>
 ## Why did you use Utilery?
 
 <a name='varnish'/>
-## Why you make the choice to use Varnish?
+## Why did you make the choice to use Varnish?
 
 <a name='django'/>
 ##Why Django?
