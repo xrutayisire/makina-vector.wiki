@@ -48,7 +48,6 @@ If you want to manually cache a delimited zone you need to edit « ./varnish/cac
 To display the tiles in a map you need to install Django.
 - Edit « install-django.sh » and change the « setup user » at the top of the file.
 - Run « `sudo sh install-django.sh` » from the repository folder.
-- Edit composite/settings.py in your django project folder and add « `'map',` » in « `INSTALLED_APPS = []` »
 
 **_// Temporarily (working on it) //_**  
 
