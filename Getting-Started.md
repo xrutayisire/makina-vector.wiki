@@ -44,7 +44,7 @@ You can restart or stop varnish:
 [Optional]  
 If you want to manually cache a delimited zone you can:
 - Edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file.
-- Run « `sudo %%%/django-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
+- Run « `sudo %%%/varnish-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
 
 <a name="django" />
 ## Django
