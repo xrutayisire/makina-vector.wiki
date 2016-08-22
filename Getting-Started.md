@@ -53,14 +53,6 @@ To display the tiles in a map you need to install Django.
 - Edit « install-django.sh » and change the « setup user » at the top of the file.
 - Run « `sudo sh install-django.sh` » from the repository folder.
 
-**_// Temporarily (working on it) //_**  
-
-To discard error 'Cross origin requests are only supported for HTTP.':
-- Please install this plugin for google chrome: 
-[here](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)  
-
-**_// Temporarily //_**
-
 When the installation is done you can launch the Django server:
 - Go to the folder of Django where manage.py is.
 - Run « sudo `%%%/utilery-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you use in views.py
