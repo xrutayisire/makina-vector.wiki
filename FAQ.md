@@ -16,7 +16,7 @@
 ## Why did you make the choice to use Varnish?
 
 <a name='django'/>
-##Why Django?
+## Why Django?
 
 <a name='mapbox'/>
 ## Do we need to use MapBox for the front-end?
