@@ -44,7 +44,7 @@ You can restart or stop varnish:
 [Optional]  
 If you want to manually cache a delimited zone you can:
 - Edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file.
-- Run « `sudo %%%/utilery-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
+- Run « `sudo %%%/django-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
 
 <a name="django" />
 ## Django
@@ -55,7 +55,7 @@ To display the tiles in a map you need to install Django.
 
 When the installation is done you can launch the Django server:
 - Go to the folder of Django where manage.py is.
-- Run « sudo `%%%/utilery-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you set in install-django.sh.
+- Run « sudo `%%%/django-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you set in install-django.sh.
 
 <a name="ready" />
 ## Ready to go !
