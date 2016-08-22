@@ -10,14 +10,15 @@
 ## Database
 
 The first step to deploy this repository is to correctly install the database.  
-To do so edit « install-database.sh » and change the « setup user » at the top of the file.  
-After that, run « `sudo sh install-database.sh` » from the repository folder.
+- Edit « install-database.sh » and change the « setup user » at the top of the file.  
+- After that, run « `sudo sh install-database.sh` » from the repository folder.
 
 <a name="utilery" />
 ## Utilery
 
-To generate vector tiles you need utilery so edit « install-utilery.sh » and change the « setup user » at the top of the file.  
-When it's done run « `sudo sh install-utilery.sh` » from the repository folder.
+To generate vector tiles you need utilery.
+- Edit « install-utilery.sh » and change the « setup user » at the top of the file.  
+- When it's done run « `sudo sh install-utilery.sh` » from the repository folder.
 
 To check if utilery is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
@@ -29,8 +30,9 @@ You can restart or stop utilery:
 <a name="varnish" />
 ## Varnish
 
-All the generated tiles will be saved in a varnish cache. To install this feature edit « install-varnish.sh » and change the « setup user » at the top of the file.  
-Next run « `sudo sh install-varnish.sh` » from the repository folder.
+All the generated tiles will be saved in a varnish cache. 
+- To install this feature edit « install-varnish.sh » and change the « setup user » at the top of the file.  
+- Next run « `sudo sh install-varnish.sh` » from the repository folder.
 
 To check if varnish is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
@@ -40,7 +42,9 @@ You can restart or stop varnish:
 - « `sudo systemctl stop varnish.service` ».
 
 [Optional]  
-If you want to manually cache a delimited zone you need to edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file and run « `sudo %%%/utilery-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
+If you want to manually cache a delimited zone you can:
+- Edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file.
+- Run « `sudo %%%/utilery-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
 
 <a name="django" />
 ## Django
@@ -57,7 +61,7 @@ To discard error 'Cross origin requests are only supported for HTTP.':
 
 **_// Temporarily //_**
 
-When you finish the installation you can launch the Django server:
+When the installation is done you can launch the Django server:
 - Go to the folder of Django where manage.py is.
 - Run « sudo `%%%/utilery-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you use in views.py
 
