@@ -4,7 +4,7 @@
 1. <a href="#utilery">Why did you use Utilery?</a>
 1. <a href="#varnish">Why you make the choice to use Varnish?</a>
 1. <a href="#django">Why Django?</a>
-1. <a href="#mapbox">Do we need to use MapBox for the front-end?</a>
+1. <a href="#mapbox">Why MapBox for the front-end?</a>
 
 <a name='imposm3'/>
 ## Why did you choose Imposm3 over Osm2pgsql?
@@ -54,6 +54,6 @@ To decide the way we will deliver vector tiles we imagine a map with all the wor
 [Django](https://www.djangoproject.com) is a very good web framework python. We want to create a map and be able to customize it directly from a browser. Django allows us to do that by providing a very good templating system. It also allows us to communicate with the database when needed. Django is fast and lightweight so that was a good compromise. You also need to know the Django part of the project is only dedicated to present a demo of a map using MakinaVector. You can realise your own map with an another language if you want.
 
 <a name='mapbox'/>
-## Do we need to use MapBox for the front-end?
+## Why MapBox for the front-end?
 
 [MapBox](https://www.mapbox.com) is an open source mapping platform which is able to handle .pbf (Protocol Buffer) tiles. MapBox has a huge community and you can find support all over the web. The documentation is very good to understand how the different style MapBox offer you are made. We choose to use a basic MapBox style, [Mapbox Streets v7](https://www.mapbox.com/vector-tiles/mapbox-streets-v7).
