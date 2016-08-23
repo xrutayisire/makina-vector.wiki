@@ -31,7 +31,7 @@ you a lot of time. Also, the tables Imposm3 create are much more understandable,
 There is a tie match between the update of OpenStreetMap data. Both of the importers can do it in less than 5 minutes for all the world.
 
 - **OpenStreetMap street V7 queries**  
-Thanks to Osm2VectorTiles project, all the queries you need to create tiles with OpenStreetMap street V7 are available.
+Thanks to [Osm2VectorTiles](http://osm2vectortiles.org) project, all the queries you need to create tiles with OpenStreetMap street V7 are available.
 This was very important for the decision because to make queries that perfectly match the style of OpenStreetMap street V7 is a hard work.
 Even more when you want very fast queries.
 
@@ -40,8 +40,13 @@ Imposm3 is definitely the best choice for MakinaVector.
 <a name='utilery'/>
 ## Why did you use Utilery?
 
+[Utilery](https://github.com/tilery/utilery/tree/master/utilery) is a great vector tile manufacturing. It allows you to generate vector tile with a simple queries file. You also have the possibility to only choose certain queries when generating tiles, this is very useful to make compositing.
+Because it is write in Python it is easy to understand when other vector tile manufacturung can be huge and hard to understand.  
+
 <a name='varnish'/>
 ## Why did you make the choice to use Varnish?
+
+To decide the way we will deliver vector tiles we imagine a map with all the world. To generate all the tiles from zoom 1 to 14 it can be very very long (20 days with a good 8 cores processor). So [Varnish](https://www.varnish-cache.org) is perfect to have a fast way to deliver tiles and a way to prevent generating all the tiles in the world. You can cache tiles if you want for a delimited zone so it will be very fast and for the rest of the world the first user will cache the tiles he sees.
 
 <a name='django'/>
 ## Why Django?
