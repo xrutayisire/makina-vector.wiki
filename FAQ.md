@@ -1,8 +1,8 @@
 ## Contents
 
-1. <a href="#imposm3">Why you choose Imposm3 over Osm2pgsql?</a>
+1. <a href="#imposm3">Why did you choose Imposm3 over Osm2pgsql?</a>
 1. <a href="#utilery">Why did you use Utilery?</a>
-1. <a href="#varnish">Why you make the choice to use Varnish?</a>
+1. <a href="#varnish">Why did you make the choice to use Varnish?</a>
 1. <a href="#django">Why Django?</a>
 1. <a href="#mapbox">Why MapBox for the front-end?</a>
 
