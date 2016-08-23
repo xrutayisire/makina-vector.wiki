@@ -9,7 +9,7 @@
 <a name='imposm3'/>
 ## Why did you choose Imposm3 over Osm2pgsql?
 
-Imposm3 and Osm2pgsql are the two best option today to import and update OpenStreetMap data. So we had to make a choice.  
+[Imposm3](https://github.com/omniscale/imposm3) and [Osm2pgsql](https://github.com/openstreetmap/osm2pgsql) are the two best option today to import and update OpenStreetMap data. So we had to make a choice.  
 The choice to use Imposm3 is based on different criteria:
 
 - **Size of the database**  
