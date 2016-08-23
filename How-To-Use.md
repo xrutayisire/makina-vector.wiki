@@ -1,16 +1,8 @@
 ## Contents
 
-1. <a href="#multiple">Multiple layers</a>
 1. <a href="#add">Add a layer</a>
 1. <a href="#remove">Remove a layer</a>
 1. <a href="#display">Display/Hide a layer</a>
-
-<a name='multiple'/>
-## Multiple layers
-
-Because MakinaVector allows you to add or remove layer directly from you browser, you have the option to disable it from the backend.  
-To temporarily remove this option you just have to edit the « multiple-style.json » file in the templates folder in your Django map application and change the first line:
-- `"multiple_style": true,` with this `"multiple_style": false,`
 
 <a name='add'/>
 ## Add a layer
