@@ -20,10 +20,12 @@ To generate vector tiles you need utilery.
 - Edit « install-utilery.sh » and change the « setup user » at the top of the file.  
 - When it's done run « `sudo sh install-utilery.sh` » from the repository folder.
 
+[Optional]
+
 To check if utilery is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
 
-You can restart or stop utilery:
+You can restart or stop utilery with theses commands:
 - « `sudo systemctl restart utilery.service` ».
 - « `sudo systemctl stop utilery.service` ».
 
@@ -34,14 +36,15 @@ All the generated tiles will be saved in a varnish cache.
 - To install this feature edit « install-varnish.sh » and change the « setup user » at the top of the file.  
 - Next run « `sudo sh install-varnish.sh` » from the repository folder.
 
+[Optional]
+
 To check if varnish is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
 
-You can restart or stop varnish:
+You can restart or stop varnish with theses commands:
 - « `sudo systemctl restart varnish.service` ».
 - « `sudo systemctl stop varnish.service` ».
-
-[Optional]  
+ 
 If you want to manually cache a delimited zone you can:
 - Edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file.
 - Run « `sudo %%%/varnish-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
