@@ -9,6 +9,34 @@
 <a name='imposm3'/>
 ## Why did you choose Imposm3 over Osm2pgsql?
 
+Imposm3 and Osm2pgsql are the two best option today to import and update OpenStreetMap data. So we had to make a choice.  
+The choice to use Imposm3 is based on different criteria:
+
+- Size of the database
+When you import OpenStreetMap data from a .pbf (Protocol Buffer) file, the file is small but after the importation you database
+will be much larger.
+The thing is Osm2pgsql create different tables we don't need to be able to make the update later. All of the tables are very huge
+because it's all the nodes and ways.
+Imposm3 don't have this particularity. It saves a lot of space and for example on a country, with Osm2pgsql, France database size is 82GB when with Imposm3 it's only 21GB. 
+
+- Time of initial importation
+Almost everything in this project is based on the time it takes to do something. You need the fastest import so you can generate tile after.
+On this point, Imposm3 is all the way faster. Because of the size of the database Imposm3 can be up to x4 times faster than Osm2pgsql.
+
+- Mapping
+Both of the importers have a great mapping system but Imposm3 allow you to create generalize table directly during the import so it saves
+you a lot of time. Also, the tables Imposm3 create are much more understandable, Osm2pgsql only create tables for the differents geometries when Imposm3 create tables about the OpenStreetMap data, like a table special for road or building.
+
+- Update the database every 5 minutes
+There is a tie match between the update of OpenStreetMap data. Both of the importers can do it in less than 5 minutes for all the world.
+
+- The queries to generate the tiles.
+Thanks to Osm2VectorTiles project, all the queries you need to create tiles with OpenStreetMap street V7 are available.
+This was very important for the decision because to make queries that perfectly match the style of OpenStreetMap street V7 is a hard work.
+Even more when you want very fast queries.
+
+Imposm3 is definitely the best choice for this MakinaVector.
+
 <a name='utilery'/>
 ## Why did you use Utilery?
 
