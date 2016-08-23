@@ -30,9 +30,9 @@ you a lot of time. Also, the tables Imposm3 create are much more understandable,
 - **Update time**  
 There is a tie match between the update of OpenStreetMap data. Both of the importers can do it in less than 5 minutes for all the world.
 
-- **OpenStreetMap street V7 queries**  
-Thanks to [Osm2VectorTiles](http://osm2vectortiles.org) project, all the queries you need to create tiles with OpenStreetMap street V7 are available.
-This was very important for the decision because to make queries that perfectly match the style of OpenStreetMap street V7 is a hard work.
+- **Mapbox Streets v7 queries**  
+Thanks to [Osm2VectorTiles](http://osm2vectortiles.org) project, all the queries you need to create tiles with Mapbox Streets v7 are available.
+This was very important for the decision because to make queries that perfectly match the style of Mapbox Streets v7 is a hard work.
 Even more when you want very fast queries.
 
 Imposm3 is definitely the best choice for MakinaVector.
@@ -51,5 +51,9 @@ To decide the way we will deliver vector tiles we imagine a map with all the wor
 <a name='django'/>
 ## Why Django?
 
+[Django](https://www.djangoproject.com) is a very good web framework python. We want to create a map and be able to customize it directly from a browser. Django allows us to do that by providing a very good templating system. It also allows us to communicate with the database when needed. Django is fast and lightweight so that was a good compromise. You also need to know the Django part of the project is only dedicated to present a demo of a map using MakinaVector. You can realise your own map with an another language if you want.
+
 <a name='mapbox'/>
 ## Do we need to use MapBox for the front-end?
+
+[MapBox](https://www.mapbox.com) is an open source mappping platfrom which is able to handle .pbf (Protocol Buffer) tiles. He have a huge community and you can find support all over the web. The documentation is very good to understand how the different style MapBox offer you are made. We choose to use a basic MapBox style, [Mapbox Streets v7](https://www.mapbox.com/vector-tiles/mapbox-streets-v7).
