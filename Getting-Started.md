@@ -20,7 +20,7 @@ To generate vector tiles you need utilery.
 - Edit « install-utilery.sh » and change the « setup user » at the top of the file.  
 - When it's done run « `sudo sh install-utilery.sh` » from the repository folder.
 
-[Optional]
+**[Optional]:**
 
 To check if utilery is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
@@ -36,7 +36,7 @@ All the generated tiles will be saved in a varnish cache.
 - To install this feature edit « install-varnish.sh » and change the « setup user » at the top of the file.  
 - Next run « `sudo sh install-varnish.sh` » from the repository folder.
 
-[Optional]
+**[Optional]:**
 
 To check if varnish is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
