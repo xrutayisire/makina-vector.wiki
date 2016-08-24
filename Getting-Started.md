@@ -56,9 +56,14 @@ To display the tiles in a map you need to install Django.
 - Edit « install-django.sh » and change the « setup user » at the top of the file.
 - Run « `sudo sh install-django.sh` » from the repository folder.
 
-When the installation is done you can launch the Django server:
-- Go to the folder of Django where manage.py is.
-- Run « sudo `%%%/django-virtualenv/bin/python manage.py runserver %%%` » and change %%% with the right folder and the port you set in install-django.sh.
+**[Optional]:**
+
+To check if varnish is installed and running:
+- Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
+
+You can restart or stop django with theses commands:
+- « `sudo systemctl restart django.service` ».
+- « `sudo systemctl stop django.service` ».
 
 <a name="ready" />
 ## Ready to go !
