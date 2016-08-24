@@ -58,7 +58,7 @@ To display the tiles in a map you need to install Django.
 
 **[Optional]:**
 
-To check if varnish is installed and running:
+To check if django is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
 
 You can restart or stop django with theses commands:
