@@ -23,7 +23,7 @@ To generate vector tiles you need utilery.
 **[Optional]:**
 
 To check if utilery is installed and running:
-- Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
+- Run « `sudo lsof -i:%%%` ». and change %% with the right port.
 
 You can restart or stop utilery with theses commands:
 - « `sudo systemctl restart utilery.service` ».
@@ -39,7 +39,7 @@ All the generated tiles will be saved in a varnish cache.
 **[Optional]:**
 
 To check if varnish is installed and running:
-- Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
+- Run « `sudo lsof -i:%%%` ». and change %% with the right port.
 
 You can restart or stop varnish with theses commands:
 - « `sudo systemctl restart varnish.service` ».
@@ -59,7 +59,7 @@ To display the tiles in a map you need to install Django.
 **[Optional]:**
 
 To check if django is installed and running:
-- Run « `sudo lsof -i:%%%` ». and change %%% with the right port.
+- Run « `sudo lsof -i:%%%` ». and change %% with the right port.
 
 You can restart or stop django with theses commands:
 - « `sudo systemctl restart django.service` ».
