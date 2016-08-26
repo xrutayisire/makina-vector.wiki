@@ -20,7 +20,7 @@ because it's all the nodes and ways.
 Imposm3 don't have this particularity. It saves a lot of space and for example on a country, with Osm2pgsql, France database size is 82GB when with Imposm3 it's only 21GB. 
 
 - **Importation time**  
-Almost everything in this project is based on the time it takes to do something. You need the fastest import so you can generate tile after.
+Almost everything in this project is based on the time it takes to do something. You need the fastest import so you can generate the tiles after.
 On this point, Imposm3 is all the way faster. Because of the size of the database Imposm3 can be up to x4 times faster than Osm2pgsql.
 
 - **Mapping**  
@@ -30,12 +30,7 @@ you a lot of time. Also, the tables Imposm3 create are much more understandable,
 - **Update time**  
 There is a tie match between the update of OpenStreetMap data. Both of the importers can do it in less than 5 minutes for all the world.
 
-- **Mapbox Streets v7 queries**  
-Thanks to [Osm2VectorTiles](http://osm2vectortiles.org) project, all the queries you need to create tiles with Mapbox Streets v7 are available.
-This was very important for the decision because to make queries that perfectly match the style of Mapbox Streets v7 is a hard work.
-Even more when you want very fast queries.
-
-Imposm3 is definitely the best choice for MakinaVector.
+So we choose Imposm3 for the differences in his favor.
 
 <a name='utilery'/>
 ## Why did you use Utilery?
