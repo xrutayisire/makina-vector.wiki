@@ -51,4 +51,4 @@ To decide the way we will deliver vector tiles we imagine a map with all the wor
 <a name='mapbox'/>
 ## Why MapBox for the front-end?
 
-[MapBox](https://www.mapbox.com) is an open source mapping platform which is able to handle .pbf (Protocol Buffer) tiles. MapBox has a huge community and you can find support all over the web. The documentation is very good to understand how the different style MapBox offer you are made. We choose to use a basic MapBox style, [Mapbox Streets v7](https://www.mapbox.com/vector-tiles/mapbox-streets-v7).
+[MapBox](https://www.mapbox.com) is an open source mapping platform which is able to handle .pbf (Protocol Buffer) tiles. MapBox has a huge community and you can find support all over the web. 
