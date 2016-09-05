@@ -58,12 +58,19 @@ To display the tiles in a map you need to install Django.
 
 **[Optional]:**
 
-To check if django is installed and running:
+To check if Django (nginx part) is installed and running:
 - Run « `sudo lsof -i:%%%` ». and change %% with the right port.
 
-You can restart or stop django with theses commands:
-- « `sudo systemctl restart django.service` ».
-- « `sudo systemctl stop django.service` ».
+You can restart or stop nginx with theses commands:
+- « `sudo systemctl restart nginx.service` ».
+- « `sudo systemctl stop nginx.service` ».
+
+To check if Django (gunicorn part) is installed and running:
+- Run « `sudo systemctl status gunicorn.service` ».
+
+You can restart or stop gunicorn with theses commands:
+- « `sudo systemctl restart gunicorn.service` ».
+- « `sudo systemctl stop gunicorn.service` ».
 
 <a name="ready" />
 ## Ready to go !
