@@ -47,7 +47,7 @@ You can restart or stop varnish with theses commands:
  
 If you want to manually cache a delimited zone you can:
 - Edit « ./varnish/cache-tiles.py » and change the « setup user » at the top of the file.
-- Run « `sudo %%%/varnish-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %%% with the right folder.
+- Run « `sudo %DIRECTORY%/varnish-virtualenv/bin/python ./varnish/cache-tiles.py` » from the repository folder and change %DIRECTORY% with the directory where varnish-virtualenv folder is.
 
 <a name="django" />
 ## Django
@@ -75,6 +75,6 @@ You can restart or stop gunicorn with theses commands:
 <a name="ready" />
 ## Ready to go !
 
-You can now open you browser and open « `%%%:%%%` » and change %%% with the host and the port you used for the Django server.
+You can now open you browser and open « `%HOST%:%PORT%` » and change %HOST% with the host and %PORT% with the port you used for the Django server.
 
 ![](http://image.noelshack.com/fichiers/2016/33/1471529147-screenshot-from-2016-08-18-16-05-24.png)
