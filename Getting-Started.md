@@ -22,8 +22,8 @@ To generate vector tiles you need utilery.
 
 **[Optional]:**
 
-To check if utilery is installed and running:
-- Run « `sudo lsof -i:%%%` ». and change %% with the right port.
+To check if utilery service is installed and active:
+- Run « `sudo systemctl status utilery.service` ».
 
 You can restart or stop utilery with theses commands:
 - « `sudo systemctl restart utilery.service` ».
@@ -38,8 +38,8 @@ All the generated tiles will be saved in a varnish cache.
 
 **[Optional]:**
 
-To check if varnish is installed and running:
-- Run « `sudo lsof -i:%%%` ». and change %% with the right port.
+To check if varnish service is installed and active:
+- Run « `sudo systemctl status varnish.service` ».
 
 You can restart or stop varnish with theses commands:
 - « `sudo systemctl restart varnish.service` ».
@@ -58,14 +58,14 @@ To display the tiles in a map you need to install Django.
 
 **[Optional]:**
 
-To check if Django (nginx part) is installed and running:
-- Run « `sudo lsof -i:%%%` ». and change %% with the right port.
+To check if Django (nginx service) is installed and active:
+- Run « `sudo systemctl status nginx.service` ».
 
 You can restart or stop nginx with theses commands:
 - « `sudo systemctl restart nginx.service` ».
 - « `sudo systemctl stop nginx.service` ».
 
-To check if Django (gunicorn part) is installed and running:
+To check if Django (gunicorn service) is installed and active:
 - Run « `sudo systemctl status gunicorn.service` ».
 
 You can restart or stop gunicorn with theses commands:
