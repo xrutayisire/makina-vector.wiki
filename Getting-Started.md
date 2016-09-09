@@ -77,4 +77,4 @@ You can restart or stop gunicorn with theses commands:
 
 You can now open you browser and open « `%HOST%:%PORT%` » and change %HOST% with the host and %PORT% with the port you used for the Django server.
 
-![](http://image.noelshack.com/fichiers/2016/33/1471529147-screenshot-from-2016-08-18-16-05-24.png)
+![](http://image.noelshack.com/fichiers/2016/36/1473430387-screenshot-from-2016-09-09-16-02-08.png)
